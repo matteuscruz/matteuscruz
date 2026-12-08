@@ -111,7 +111,7 @@ My background spans **Engeneering, Computer Science, Data Science and Artificial
   </tr>
   <tr>
     <td><small>📄 <a href="https://matteuscruz.github.io/my_research/rppg-facial-rois/" target="_blank"><em>Advances in the Use of rPPG for Non-Invasive Heart Rate Estimation</em></a><br>SBrT, 2025</small></td>
-    <td><small>📄 <em>Brain Tumor Detection Using YOLOv11 on Edge Computing for Decision Support</em><br>ACDSA, 2025</small></td>
+    <td><small>📄 <a href="https://matteuscruz.github.io/my_research/brain-tumor-yolov11-edge/" target="_blank"><em>Brain Tumor Detection Using YOLOv11 on Edge Computing for Decision Support</em></a><br>ACDSA, 2025</small></td>
   </tr>
   <tr>
     <td><small>📄 <a href="https://matteuscruz.github.io/my_research/fl-healthcare-lascas/" target="_blank"><em>Enhancing Healthcare Through Collaborative Intelligence: a Federated Learning Case Study</em></a><br>IEEE LASCAS, 2025</small></td>
@@ -127,7 +127,7 @@ My background spans **Engeneering, Computer Science, Data Science and Artificial
   </tr>
   <tr>
     <td><small>📄 <a href="https://matteuscruz.github.io/my_research/ship-classification-cnn/" target="_blank"><em>Evaluating Computer Vision Architectures for Ship Classification: A Comparative Study</em></a><br>SBrT, 2023</small></td>
-    <td><small>📄 <em>Smart Farming with Computer Vision: Detecting Diseases in Strawberry Crops via Mobile Applications</em><br>SBrT, 2023</small></td>
+    <td><small>📄 <a href="https://matteuscruz.github.io/my_research/strawberry-mobile-cv/" target="_blank"><em>Smart Farming with Computer Vision: Detecting Diseases in Strawberry Crops via Mobile Applications</em></a><br>SBrT, 2023</small></td>
   </tr>
   <tr>
     <td><small>📄 <a href="https://matteuscruz.github.io/my_research/lora-dairy-iot/" target="_blank"><em>Design, Deployment, and Validation of a Low-Cost IoT Platform based on LoRa for Precision Dairy Farming</em></a><br>SBrT, 2023</small></td>
