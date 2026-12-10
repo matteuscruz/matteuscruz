@@ -102,7 +102,7 @@ My background spans **Engeneering, Computer Science, Data Science and Artificial
 
 <table>
   <tr>
-    <td><small>📄 <em>Beyond Nano on YOLO11: Scaling Pico and Femto Models for Resource-Constrained UAV Object Detection</em><br>ACDSA, 2027</small></td>
+    <td><small>📄 <a href="https://matteuscruz.github.io/my_research/yolo11-pico-femto-uav/" target="_blank"><em>Beyond Nano on YOLO11: Scaling Pico and Femto Models for Resource-Constrained UAV Object Detection</em></a><br>ACDSA, 2027</small></td>
     <td><small>📄 <a href="https://matteuscruz.github.io/my_research/uav-yolo11-yolo26/" target="_blank"><em>Experimental Ground-Marker Detection for UAV Landing: An Evaluation of YOLO11 and YOLO26</em></a><br>ACDSA, 2027</small></td>
   </tr>
   <tr>
